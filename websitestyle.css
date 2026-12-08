@@ -130,3 +130,15 @@ img {
 .card:hover .card-link {
   text-decoration: underline;
 }
+
+/* Links in the top-right corner */
+.top-nav {
+  display: flex;
+  justify-content: flex-end;   /* pushes the links to the right */
+  gap: 24px;                   /* space between the links */
+  margin-bottom: 20px;
+}
+
+.top-nav a {
+  font-weight: 600;
+}
