@@ -8,9 +8,8 @@ body { /* We can style any HTML element by using its name - here we're styling t
   /* We want text that uses a clean sans-serif font, is usually 16px big and close to black */
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-size: 16px;
-  color: #1276A2;
+  color: #1E5275;
   line-height: 1.2;
-  /* we want an off white page, that's centered and not too wide */
   background-color: #FDFCF8;
   margin:0 auto;
   max-width: 1000px;
@@ -92,7 +91,7 @@ img {
 
 /* Image area: square top half */
 .card-image {
-  aspect-ratio: 4 / 3;             /* change to 1 / 1 for a perfect square */
+  aspect-ratio: 5 / 3;             /* change to 1 / 1 for a perfect square */
   background-color: #ECEBE8;
   border-bottom: 1px solid #333333;
   display: flex;
