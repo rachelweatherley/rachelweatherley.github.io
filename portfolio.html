@@ -100,11 +100,23 @@
 <section>
         <div class="chart-description">
             <p>
-                Here are house prices in the UK, which has increased in the main since 1970.
+                Here are house prices in the UK, which have fluctuated greatly since 1970!.
             </p>
         </div>
         <figure id="Location5"></figure> 
 
+<section>
+        <div class="chart-description">
+            <h2>Practical #8: Big data: do "posh" words affect prices?</h2>
+            <p>
+            The below chart looks at a few modifying words attached to classic menu items to see if they 
+                have any influence on pricing. Unsurprisingly, words relating to the size or amount of food
+                one will get ('mini' and 'double' have some of the biggest influence.  But interestingly, not 
+                all of the words I've designated as 'posh' are alike. Below you can see a group of words that 
+                have no bearing on the median price at all, whereas others have quite a difference."
+            </p>
+        </div>
+        <figure id="Location6"></figure> 
     
     <!-- Do you want to add more sections? -->
         <!-- Try copying pasting the section above -->
@@ -118,7 +130,6 @@
 
         let figure_1_spec = "https://raw.githubusercontent.com/EconomicsObservatory/courses/main/2/s2_chart2.json"; // We're storing the URL of the graph we want to display in a variable
                                                                                                                     // You should have a spec for a graph in this same folder. Just specify its name here, e.g. let figure_1_spec = "chart1.json"
-
         vegaEmbed('#Location1', figure_1_spec) // We're using the vegaEmbed function to put a graph in the element with id figure_1
         
         let figure_2_spec = "https://raw.githubusercontent.com/EconomicsObservatory/courses/main/3/s3_chart3.json";
@@ -132,6 +143,9 @@
 
         let figure_5_spec = "https://raw.githubusercontent.com/rachelweatherley/rachelweatherley.github.io/refs/heads/main/house%20price%20chart.json";
         vegaEmbed('#Location5', figure_5_spec)
+
+        let figure_6_spec = "https://raw.githubusercontent.com/rachelweatherley/rachelweatherley.github.io/refs/heads/main/week8poshwordchart.json";
+        vegaEmbed('#Location6', figure_6_spec)
         
         // Do you want to add more graphs?
         // try defining a new variable for figure_3_spec, adding VegaEmbed for Location3, and adding a new section in the HTML
