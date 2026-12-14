@@ -155,3 +155,8 @@ img {
   min-width: 0;            /* lets a chart shrink to fit its column */
   overflow-x: auto;        /* a chart that's still too wide scrolls instead of spilling over */
 }
+.chart-row figure {
+  margin: 0;
+  min-width: 0;
+  overflow-x: auto;
+}
