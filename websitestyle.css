@@ -141,3 +141,17 @@ img {
 .top-nav a {
   font-weight: 600;
 }
+
+/* Charts from the same week sit side by side, and stack on phones */
+.chart-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 32px;
+  align-items: start;      /* tops line up even if the charts differ in height */
+  margin: 24px 0;
+}
+
+.chart {
+  min-width: 0;            /* lets a chart shrink to fit its column */
+  overflow-x: auto;        /* a chart that's still too wide scrolls instead of spilling over */
+}
