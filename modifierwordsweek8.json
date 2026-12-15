@@ -151,7 +151,7 @@
     }
   ],
   "title": "What's in a word?",
-  "width": 650,
+  "width": 700,
   "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
   "datasets": {
     "data-d285a7403ed98ae579761d64a864032b": [{"x": 0}],
