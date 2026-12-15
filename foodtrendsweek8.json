@@ -1,0 +1,175 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Matcha is the new quinoa",
+    "subtitle": "% of menus mentioning each word, UK, 2017–2025 (each panel has its own scale)",
+    "anchor": "start",
+    "fontSize": 18,
+    "subtitleFontSize": 12,
+    "subtitleColor": "#555"
+  },
+  "vconcat": [
+    {
+      "data": {
+        "values": [
+          {"trend": "matcha", "year": 2017, "share": 2.1},
+          {"trend": "matcha", "year": 2018, "share": 2.8},
+          {"trend": "matcha", "year": 2019, "share": 3.8},
+          {"trend": "matcha", "year": 2020, "share": 4.7},
+          {"trend": "matcha", "year": 2021, "share": 6.8},
+          {"trend": "matcha", "year": 2022, "share": 8.1},
+          {"trend": "matcha", "year": 2023, "share": 11.3},
+          {"trend": "matcha", "year": 2024, "share": 13.8},
+          {"trend": "matcha", "year": 2025, "share": 20.4},
+          {"trend": "chai", "year": 2017, "share": 4.8},
+          {"trend": "chai", "year": 2018, "share": 6.2},
+          {"trend": "chai", "year": 2019, "share": 6.9},
+          {"trend": "chai", "year": 2020, "share": 8.3},
+          {"trend": "chai", "year": 2021, "share": 10.9},
+          {"trend": "chai", "year": 2022, "share": 12.4},
+          {"trend": "chai", "year": 2023, "share": 16.3},
+          {"trend": "chai", "year": 2024, "share": 18.1},
+          {"trend": "chai", "year": 2025, "share": 21.4},
+          {"trend": "biscoff", "year": 2017, "share": 0.2},
+          {"trend": "biscoff", "year": 2018, "share": 0.5},
+          {"trend": "biscoff", "year": 2019, "share": 0.9},
+          {"trend": "biscoff", "year": 2020, "share": 1.8},
+          {"trend": "biscoff", "year": 2021, "share": 3},
+          {"trend": "biscoff", "year": 2022, "share": 3.9},
+          {"trend": "biscoff", "year": 2023, "share": 5.1},
+          {"trend": "biscoff", "year": 2024, "share": 5.5},
+          {"trend": "biscoff", "year": 2025, "share": 7.3},
+          {"trend": "pistachio", "year": 2017, "share": 4},
+          {"trend": "pistachio", "year": 2018, "share": 3.3},
+          {"trend": "pistachio", "year": 2019, "share": 3.4},
+          {"trend": "pistachio", "year": 2020, "share": 3.6},
+          {"trend": "pistachio", "year": 2021, "share": 3.7},
+          {"trend": "pistachio", "year": 2022, "share": 5.5},
+          {"trend": "pistachio", "year": 2023, "share": 6.8},
+          {"trend": "pistachio", "year": 2024, "share": 8},
+          {"trend": "pistachio", "year": 2025, "share": 11.4},
+          {"trend": "hot honey", "year": 2017, "share": 0},
+          {"trend": "hot honey", "year": 2018, "share": 0},
+          {"trend": "hot honey", "year": 2019, "share": 0},
+          {"trend": "hot honey", "year": 2020, "share": 0},
+          {"trend": "hot honey", "year": 2021, "share": 0.1},
+          {"trend": "hot honey", "year": 2022, "share": 0.1},
+          {"trend": "hot honey", "year": 2023, "share": 0.4},
+          {"trend": "hot honey", "year": 2024, "share": 1.4},
+          {"trend": "hot honey", "year": 2025, "share": 3.5},
+          {"trend": "plant-based", "year": 2017, "share": 0},
+          {"trend": "plant-based", "year": 2018, "share": 0},
+          {"trend": "plant-based", "year": 2019, "share": 1.3},
+          {"trend": "plant-based", "year": 2020, "share": 1.5},
+          {"trend": "plant-based", "year": 2021, "share": 2.1},
+          {"trend": "plant-based", "year": 2022, "share": 3.9},
+          {"trend": "plant-based", "year": 2023, "share": 4.9},
+          {"trend": "plant-based", "year": 2024, "share": 4.3},
+          {"trend": "plant-based", "year": 2025, "share": 3.4},
+          {"trend": "quinoa", "year": 2017, "share": 7.3},
+          {"trend": "quinoa", "year": 2018, "share": 6.3},
+          {"trend": "quinoa", "year": 2019, "share": 5.2},
+          {"trend": "quinoa", "year": 2020, "share": 3.5},
+          {"trend": "quinoa", "year": 2021, "share": 3.2},
+          {"trend": "quinoa", "year": 2022, "share": 2.1},
+          {"trend": "quinoa", "year": 2023, "share": 2.7},
+          {"trend": "quinoa", "year": 2024, "share": 1.7},
+          {"trend": "quinoa", "year": 2025, "share": 1.5},
+          {"trend": "pulled pork", "year": 2017, "share": 6.9},
+          {"trend": "pulled pork", "year": 2018, "share": 6.6},
+          {"trend": "pulled pork", "year": 2019, "share": 4.5},
+          {"trend": "pulled pork", "year": 2020, "share": 2.6},
+          {"trend": "pulled pork", "year": 2021, "share": 2.7},
+          {"trend": "pulled pork", "year": 2022, "share": 2.3},
+          {"trend": "pulled pork", "year": 2023, "share": 2.5},
+          {"trend": "pulled pork", "year": 2024, "share": 2.3},
+          {"trend": "pulled pork", "year": 2025, "share": 2.5}
+        ]
+      },
+      "facet": {
+        "field": "trend",
+        "type": "nominal",
+        "title": null,
+        "sort": [
+          "matcha",
+          "chai",
+          "biscoff",
+          "pistachio",
+          "hot honey",
+          "plant-based",
+          "quinoa",
+          "pulled pork"
+        ],
+        "header": {
+          "labelFontSize": 13,
+          "labelFontWeight": "bold",
+          "labelColor": "#333"
+        }
+      },
+      "columns": 4,
+      "spec": {
+        "width": 150,
+        "height": 110,
+        "mark": {
+          "type": "line",
+          "color": "#a42d72",
+          "strokeWidth": 2,
+          "point": {"color": "#a42d72", "size": 30}
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "ordinal",
+            "title": null,
+            "axis": {"labelAngle": 0, "values": [2017, 2021, 2025]}
+          },
+          "y": {
+            "field": "share",
+            "type": "quantitative",
+            "title": "% of menus"
+          },
+          "tooltip": [
+            {"field": "trend", "title": "Word"},
+            {"field": "year", "title": "Year"},
+            {"field": "share", "title": "% of menus", "format": ".1f"}
+          ]
+        }
+      },
+      "resolve": {"scale": {"y": "independent"}}
+    },
+    {
+      "width": 700,
+      "height": 30,
+      "data": {"values": [{}]},
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "top",
+        "fontSize": 11,
+        "color": "#777",
+        "lineHeight": 15
+      },
+      "encoding": {
+        "x": {"value": 0},
+        "y": {"value": 0},
+        "text": {
+          "value": [
+            "Share of venues whose menu mentions the word at least once. 2026 left out (part-year).",
+            "Source: LSE Growth Lab, AutoCPI (menu photos): 5% UK venue sample plus London cafes, pubs and bakeries."
+          ]
+        }
+      }
+    }
+  ],
+  "spacing": 10,
+  "config": {
+    "font": "Helvetica Neue, Arial, sans-serif",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#666",
+      "titleColor": "#666",
+      "gridColor": "#eee",
+      "titleFontWeight": "normal"
+    }
+  }
+}
