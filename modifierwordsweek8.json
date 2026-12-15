@@ -1,0 +1,361 @@
+{
+  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
+  "layer": [
+    {
+      "data": {"name": "data-d285a7403ed98ae579761d64a864032b"},
+      "mark": {"type": "rule", "color": "#999"},
+      "encoding": {"x": {"field": "x", "type": "quantitative"}}
+    },
+    {
+      "data": {"name": "data-8cc82e133cf513055918b965bfde09b4"},
+      "mark": {"type": "rule", "strokeWidth": 6},
+      "encoding": {
+        "color": {
+          "condition": {"test": "abs(datum.premium) < 0.5", "value": "#dddddd"},
+          "value": "#f0c7df"
+        },
+        "tooltip": [
+          {"field": "word", "title": "Word", "type": "nominal"},
+          {
+            "field": "premium",
+            "format": "+.0f",
+            "title": "Median premium %",
+            "type": "quantitative"
+          },
+          {
+            "field": "p25",
+            "format": "+.0f",
+            "title": "25th percentile %",
+            "type": "quantitative"
+          },
+          {
+            "field": "p75",
+            "format": "+.0f",
+            "title": "75th percentile %",
+            "type": "quantitative"
+          },
+          {
+            "field": "dearer",
+            "format": ".0f",
+            "title": "% of pairs dearer",
+            "type": "quantitative"
+          },
+          {
+            "field": "pairs",
+            "format": ",",
+            "title": "Venue–dish pairs",
+            "type": "quantitative"
+          },
+          {
+            "field": "venues",
+            "format": ",",
+            "title": "Venues",
+            "type": "quantitative"
+          }
+        ],
+        "x": {"field": "p25", "type": "quantitative"},
+        "x2": {"field": "p75"},
+        "y": {
+          "field": "word",
+          "sort": {"field": "premium", "order": "descending"},
+          "title": null,
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "data": {"name": "data-8cc82e133cf513055918b965bfde09b4"},
+      "mark": {"type": "circle", "opacity": 1, "size": 100},
+      "encoding": {
+        "color": {
+          "condition": {"test": "abs(datum.premium) < 0.5", "value": "#9a9a9a"},
+          "value": "#a42d72"
+        },
+        "tooltip": [
+          {"field": "word", "title": "Word", "type": "nominal"},
+          {
+            "field": "premium",
+            "format": "+.0f",
+            "title": "Median premium %",
+            "type": "quantitative"
+          },
+          {
+            "field": "p25",
+            "format": "+.0f",
+            "title": "25th percentile %",
+            "type": "quantitative"
+          },
+          {
+            "field": "p75",
+            "format": "+.0f",
+            "title": "75th percentile %",
+            "type": "quantitative"
+          },
+          {
+            "field": "dearer",
+            "format": ".0f",
+            "title": "% of pairs dearer",
+            "type": "quantitative"
+          },
+          {
+            "field": "pairs",
+            "format": ",",
+            "title": "Venue–dish pairs",
+            "type": "quantitative"
+          },
+          {
+            "field": "venues",
+            "format": ",",
+            "title": "Venues",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "field": "premium",
+          "title": "Price vs same dish without modifying word, same venue (%)",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "word",
+          "sort": {"field": "premium", "order": "descending"},
+          "title": null,
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "data": {"name": "data-8cc82e133cf513055918b965bfde09b4"},
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "color": "#444",
+        "dx": 10,
+        "fontSize": 12
+      },
+      "encoding": {
+        "text": {"field": "lab", "type": "nominal"},
+        "x": {"field": "p75", "type": "quantitative"},
+        "y": {
+          "field": "word",
+          "sort": {"field": "premium", "order": "descending"},
+          "title": null,
+          "type": "nominal"
+        }
+      },
+      "transform": [
+        {
+          "calculate": "abs(datum.premium) < 0.5 ? 'no premium' : (datum.premium > 0 ? '+' : '') + format(datum.premium, '.0f') + '%'",
+          "as": "lab"
+        }
+      ]
+    }
+  ],
+  "title": "What's in a word?",
+  "width": 650,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "datasets": {
+    "data-d285a7403ed98ae579761d64a864032b": [{"x": 0}],
+    "data-8cc82e133cf513055918b965bfde09b4": [
+      {
+        "word": "loaded",
+        "pairs": 1264,
+        "venues": 1013,
+        "premium": 41.4,
+        "p25": 11.5,
+        "p75": 89,
+        "dearer": 82.2,
+        "naive": 26.5
+      },
+      {
+        "word": "large",
+        "pairs": 3074,
+        "venues": 1657,
+        "premium": 23.1,
+        "p25": 7.7,
+        "p75": 43.5,
+        "dearer": 81.3,
+        "naive": 12.5
+      },
+      {
+        "word": "double",
+        "pairs": 3753,
+        "venues": 2676,
+        "premium": 16,
+        "p25": 2.1,
+        "p75": 29.6,
+        "dearer": 75.8,
+        "naive": 8.7
+      },
+      {
+        "word": "gourmet",
+        "pairs": 371,
+        "venues": 306,
+        "premium": 16,
+        "p25": 0,
+        "p75": 30.7,
+        "dearer": 72.2,
+        "naive": 10
+      },
+      {
+        "word": "truffle",
+        "pairs": 1489,
+        "venues": 1011,
+        "premium": 9.1,
+        "p25": 0,
+        "p75": 33.3,
+        "dearer": 61.6,
+        "naive": 24.6
+      },
+      {
+        "word": "signature",
+        "pairs": 515,
+        "venues": 424,
+        "premium": 8.2,
+        "p25": -0.6,
+        "p75": 25.9,
+        "dearer": 63.5,
+        "naive": 17.2
+      },
+      {
+        "word": "matcha",
+        "pairs": 2487,
+        "venues": 1998,
+        "premium": 5.3,
+        "p25": 0,
+        "p75": 14.1,
+        "dearer": 62.5,
+        "naive": 8.5
+      },
+      {
+        "word": "sourdough",
+        "pairs": 1607,
+        "venues": 969,
+        "premium": 2.3,
+        "p25": -12.5,
+        "p75": 50,
+        "dearer": 51,
+        "naive": 13
+      },
+      {
+        "word": "hand-cut",
+        "pairs": 242,
+        "venues": 178,
+        "premium": 0,
+        "p25": -13.2,
+        "p75": 13.3,
+        "dearer": 42.1,
+        "naive": 18.8
+      },
+      {
+        "word": "artisan",
+        "pairs": 96,
+        "venues": 80,
+        "premium": 0,
+        "p25": -10.7,
+        "p75": 17.5,
+        "dearer": 44.8,
+        "naive": 21.6
+      },
+      {
+        "word": "organic",
+        "pairs": 417,
+        "venues": 292,
+        "premium": 0,
+        "p25": -14.3,
+        "p75": 20.5,
+        "dearer": 46.8,
+        "naive": 4.8
+      },
+      {
+        "word": "homemade",
+        "pairs": 1490,
+        "venues": 1043,
+        "premium": 0,
+        "p25": -10.3,
+        "p75": 20.6,
+        "dearer": 46.1,
+        "naive": 5.7
+      },
+      {
+        "word": "vegan",
+        "pairs": 4279,
+        "venues": 2453,
+        "premium": 0,
+        "p25": -9.1,
+        "p75": 7.7,
+        "dearer": 35,
+        "naive": 7.1
+      },
+      {
+        "word": "plant-based",
+        "pairs": 638,
+        "venues": 516,
+        "premium": 0,
+        "p25": -8.8,
+        "p75": 4.2,
+        "dearer": 31.7,
+        "naive": 13.4
+      },
+      {
+        "word": "crispy",
+        "pairs": 3550,
+        "venues": 1928,
+        "premium": 0,
+        "p25": -7.8,
+        "p75": 18.4,
+        "dearer": 48.3,
+        "naive": 10
+      },
+      {
+        "word": "gluten-free",
+        "pairs": 2074,
+        "venues": 818,
+        "premium": 0,
+        "p25": -10.1,
+        "p75": 12.5,
+        "dearer": 40.6,
+        "naive": 4.7
+      },
+      {
+        "word": "spicy",
+        "pairs": 3146,
+        "venues": 1852,
+        "premium": 0,
+        "p25": -6.7,
+        "p75": 14.3,
+        "dearer": 44.2,
+        "naive": 4.9
+      },
+      {
+        "word": "small",
+        "pairs": 2547,
+        "venues": 1302,
+        "premium": -23.2,
+        "p25": -35.7,
+        "p75": -10.9,
+        "dearer": 12,
+        "naive": -20.5
+      },
+      {
+        "word": "mini",
+        "pairs": 1102,
+        "venues": 828,
+        "premium": -29.1,
+        "p25": -44.1,
+        "p75": 0,
+        "dearer": 19.3,
+        "naive": -21.6
+      },
+      {
+        "word": "kids",
+        "pairs": 1048,
+        "venues": 705,
+        "premium": -31.1,
+        "p25": -46,
+        "p75": -11.7,
+        "dearer": 13.7,
+        "naive": -28.3
+      }
+    ]
+  }
+}
