@@ -1,0 +1,574 @@
+
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Matcha lattes got relatively dearer after Japan's poor 2025 harvest",
+    "subtitle": [
+      "Extra cost over the same café's other lattes, %, by half-year. Chai, now mainstream, carries no premium at all"
+    ],
+    "anchor": "start",
+    "fontSize": 16,
+    "subtitleFontSize": 12,
+    "subtitleColor": "#555"
+  },
+  "vconcat": [
+    {
+      "width": 560,
+      "height": 280,
+      "data": {
+        "values": [
+          {
+            "drink": "Matcha latte",
+            "half": "2017-H1",
+            "premium": 7.6,
+            "pence": 23,
+            "cafes": 10,
+            "thin": true
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2017-H2",
+            "premium": 0.8,
+            "pence": 2,
+            "cafes": 18,
+            "thin": true
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2018-H1",
+            "premium": 6.7,
+            "pence": 20,
+            "cafes": 23,
+            "thin": true
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2018-H2",
+            "premium": 4.4,
+            "pence": 15,
+            "cafes": 32,
+            "thin": true
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2019-H1",
+            "premium": 6.7,
+            "pence": 20,
+            "cafes": 38,
+            "thin": true
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2019-H2",
+            "premium": 5.2,
+            "pence": 15,
+            "cafes": 52,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2020-H1",
+            "premium": 3.7,
+            "pence": 10,
+            "cafes": 38,
+            "thin": true
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2020-H2",
+            "premium": 0.8,
+            "pence": 2,
+            "cafes": 36,
+            "thin": true
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2021-H1",
+            "premium": 2.9,
+            "pence": 10,
+            "cafes": 55,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2021-H2",
+            "premium": 3.5,
+            "pence": 10,
+            "cafes": 72,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2022-H1",
+            "premium": 5.3,
+            "pence": 20,
+            "cafes": 101,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2022-H2",
+            "premium": 2.9,
+            "pence": 10,
+            "cafes": 158,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2023-H1",
+            "premium": 3.0,
+            "pence": 10,
+            "cafes": 217,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2023-H2",
+            "premium": 2.8,
+            "pence": 10,
+            "cafes": 242,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2024-H1",
+            "premium": 2.6,
+            "pence": 10,
+            "cafes": 283,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2024-H2",
+            "premium": 3.9,
+            "pence": 15,
+            "cafes": 357,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2025-H1",
+            "premium": 3.3,
+            "pence": 15,
+            "cafes": 465,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2025-H2",
+            "premium": 4.9,
+            "pence": 20,
+            "cafes": 678,
+            "thin": false
+          },
+          {
+            "drink": "Matcha latte",
+            "half": "2026-H1",
+            "premium": 5.8,
+            "pence": 25,
+            "cafes": 743,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2017-H1",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 28,
+            "thin": true
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2017-H2",
+            "premium": 2.0,
+            "pence": 6,
+            "cafes": 56,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2018-H1",
+            "premium": 3.4,
+            "pence": 10,
+            "cafes": 53,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2018-H2",
+            "premium": 3.8,
+            "pence": 10,
+            "cafes": 82,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2019-H1",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 85,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2019-H2",
+            "premium": 3.8,
+            "pence": 10,
+            "cafes": 90,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2020-H1",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 61,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2020-H2",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 85,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2021-H1",
+            "premium": 1.7,
+            "pence": 5,
+            "cafes": 104,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2021-H2",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 146,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2022-H1",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 191,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2022-H2",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 274,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2023-H1",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 334,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2023-H2",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 398,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2024-H1",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 453,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2024-H2",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 491,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2025-H1",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 582,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2025-H2",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 720,
+            "thin": false
+          },
+          {
+            "drink": "Chai latte",
+            "half": "2026-H1",
+            "premium": 0.0,
+            "pence": 0,
+            "cafes": 800,
+            "thin": false
+          }
+        ]
+      },
+      "encoding": {
+        "x": {
+          "field": "half",
+          "type": "ordinal",
+          "title": null,
+          "axis": {
+            "labelAngle": 0,
+            "labelExpr": "indexof(datum.value,'H1')>0 ? slice(datum.value,0,4) : ''",
+            "ticks": false
+          }
+        }
+      },
+      "layer": [
+        {
+          "data": {
+            "values": [
+              {
+                "half": "2025-H1",
+                "t": "After Japan's poor 2025 harvest"
+              }
+            ]
+          },
+          "layer": [
+            {
+              "mark": {
+                "type": "rule",
+                "strokeDash": [
+                  4,
+                  3
+                ],
+                "color": "#999"
+              },
+              "encoding": {
+                "x": {
+                  "field": "half",
+                  "type": "ordinal"
+                }
+              }
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "right",
+                "dx": -5,
+                "dy": 4,
+                "baseline": "top",
+                "fontSize": 11,
+                "color": "#666"
+              },
+              "encoding": {
+                "x": {
+                  "field": "half",
+                  "type": "ordinal"
+                },
+                "y": {
+                  "value": 0
+                },
+                "text": {
+                  "field": "t"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "mark": {
+            "type": "line",
+            "strokeWidth": 2.5
+          },
+          "encoding": {
+            "y": {
+              "field": "premium",
+              "type": "quantitative",
+              "title": null,
+              "scale": {
+                "domain": [
+                  0,
+                  9
+                ]
+              },
+              "axis": {
+                "values": [
+                  0,
+                  2,
+                  4,
+                  6,
+                  8
+                ],
+                "labelExpr": "datum.value+'%'"
+              }
+            },
+            "color": {
+              "field": "drink",
+              "type": "nominal",
+              "legend": null,
+              "scale": {
+                "domain": [
+                  "Matcha latte",
+                  "Chai latte"
+                ],
+                "range": [
+                  "#a42d72",
+                  "#c9a227"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "point",
+            "size": 50,
+            "strokeWidth": 2,
+            "opacity": 1
+          },
+          "encoding": {
+            "y": {
+              "field": "premium",
+              "type": "quantitative"
+            },
+            "color": {
+              "field": "drink",
+              "type": "nominal"
+            },
+            "tooltip": [
+              {
+                "field": "drink",
+                "title": "Drink"
+              },
+              {
+                "field": "half",
+                "title": "Period"
+              },
+              {
+                "field": "premium",
+                "title": "Premium %",
+                "format": "+.1f"
+              },
+              {
+                "field": "pence",
+                "title": "Premium (pence)"
+              },
+              {
+                "field": "cafes",
+                "title": "Cafés compared",
+                "format": ","
+              },
+              {
+                "field": "thin",
+                "title": "Fewer than 50 cafés?"
+              }
+            ],
+            "fill": {
+              "condition": {
+                "test": "datum.thin",
+                "value": "white"
+              },
+              "field": "drink",
+              "type": "nominal",
+              "scale": {
+                "domain": [
+                  "Matcha latte",
+                  "Chai latte"
+                ],
+                "range": [
+                  "#a42d72",
+                  "#c9a227"
+                ]
+              },
+              "legend": null
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": "datum.half=='2026-H1'"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 8,
+            "fontSize": 12,
+            "fontWeight": "bold"
+          },
+          "encoding": {
+            "y": {
+              "field": "premium",
+              "type": "quantitative"
+            },
+            "text": {
+              "field": "drink"
+            },
+            "color": {
+              "field": "drink",
+              "type": "nominal"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "width": 560,
+      "height": 45,
+      "data": {
+        "values": [
+          {}
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "top",
+        "fontSize": 11,
+        "color": "#777",
+        "lineHeight": 15
+      },
+      "encoding": {
+        "x": {
+          "value": 0
+        },
+        "y": {
+          "value": 0
+        },
+        "text": {
+          "value": [
+            "Median premium among cafés selling both in the same half-year. Hollow dots means that fewer than 50 cafés compared, so less representative.",
+            "Matcha points since 2022 rest on 100–740 cafés each. 2026 = January - June.",
+            "Source: LSE Growth Lab, AutoCPI (menu photos): 5% UK venue sample plus London cafes, pubs and bakeries."
+          ]
+        }
+      }
+    }
+  ],
+  "spacing": 10,
+  "config": {
+    "font": "Helvetica Neue, Arial, sans-serif",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#666",
+      "titleColor": "#666",
+      "gridColor": "#eee",
+      "domainColor": "#ccc"
+    }
+  }
+}
