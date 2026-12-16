@@ -8,7 +8,7 @@ body { /* We can style any HTML element by using its name - here we're styling t
   /* We want text that uses a clean sans-serif font, is usually 16px big and close to black */
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   font-size: 16px;
-  color: #1E5275;
+  color: #282828;
   line-height: 1.2;
   background-color: #FDFCF8;
   margin:0 auto;
@@ -51,7 +51,7 @@ section {
 /* Links */
 /* We want the links to be a little more visible  and a different color */
 a {
-  color: #008ECC;
+  color: #00b8cc;
   text-decoration: none;
 }
 
