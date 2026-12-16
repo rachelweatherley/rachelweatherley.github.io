@@ -164,7 +164,7 @@ img {
 h2::after {
   content: "✻";                     /* the decoration: swap for ✿ ❀ ✦ ❋ ✾ if you prefer */
   display: block;                   /* puts it on its own line under the heading text */
-  width: 95%;                       /* how far across the page the line goes */
+  width: 100%;                       /* how far across the page the line goes */
   margin-top: 8px;                 /* space between the heading text and the line */
   text-align: right;                /* places the flower at the right-hand end */
   font-size: 18px;                  /* fixed size, so it doesn't grow with .big headings */
