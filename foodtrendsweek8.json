@@ -154,7 +154,7 @@
         "y": {"value": 0},
         "text": {
           "value": [
-            "Share of venues whose menu mentions the word at least once. 2026 left out (part-year).",
+            "Share of venues whose menu mentions the word at least once.",
             "Source: LSE Growth Lab, AutoCPI (menu photos): 5% UK venue sample plus London cafes, pubs and bakeries."
           ]
         }
