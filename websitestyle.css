@@ -165,13 +165,28 @@ img {
 h1::after {
   content: "✻";                     /* the decoration: swap for ✿ ❀ ✦ ❋ ✾ if you prefer */
   display: block;                   /* puts it on its own line under the heading text */
-  width: 85%;                       /* how far across the page the line goes */
+  width: 95%;                       /* how far across the page the line goes */
   margin-top: 12px;                 /* space between the heading text and the line */
   text-align: right;                /* places the flower at the right-hand end */
   font-size: 18px;                  /* fixed size, so it doesn't grow with .big headings */
   font-weight: normal;
   line-height: 1;
-  color: #9AA5AD;                   /* soft blue-grey to match your colours */
+  color: #282828;                   /* soft blue-grey to match your colours */
   /* draws the 1px line, stopping just before the flower */
   background: linear-gradient(#C8CCCF, #C8CCCF) left center / calc(100% - 1.5em) 1px no-repeat;
 }
+
+h2::after {
+  content: "✻";                     /* the decoration: swap for ✿ ❀ ✦ ❋ ✾ if you prefer */
+  display: block;                   /* puts it on its own line under the heading text */
+  width: 95%;                       /* how far across the page the line goes */
+  margin-top: 12px;                 /* space between the heading text and the line */
+  text-align: right;                /* places the flower at the right-hand end */
+  font-size: 18px;                  /* fixed size, so it doesn't grow with .big headings */
+  font-weight: normal;
+  line-height: 1;
+  color: #282828;                   /* soft blue-grey to match your colours */
+  /* draws the 1px line, stopping just before the flower */
+  background: linear-gradient(#C8CCCF, #C8CCCF) left center / calc(100% - 1.5em) 1px no-repeat;
+}
+
