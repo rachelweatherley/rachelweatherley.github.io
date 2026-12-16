@@ -160,3 +160,18 @@ img {
   min-width: 0;
   overflow-x: auto;
 }
+
+/* Thin grey line under each H1, with a little flower at the end */
+h1::after {
+  content: "✻";                     /* the decoration: swap for ✿ ❀ ✦ ❋ ✾ if you prefer */
+  display: block;                   /* puts it on its own line under the heading text */
+  width: 85%;                       /* how far across the page the line goes */
+  margin-top: 12px;                 /* space between the heading text and the line */
+  text-align: right;                /* places the flower at the right-hand end */
+  font-size: 18px;                  /* fixed size, so it doesn't grow with .big headings */
+  font-weight: normal;
+  line-height: 1;
+  color: #9AA5AD;                   /* soft blue-grey to match your colours */
+  /* draws the 1px line, stopping just before the flower */
+  background: linear-gradient(#C8CCCF, #C8CCCF) left center / calc(100% - 1.5em) 1px no-repeat;
+}
