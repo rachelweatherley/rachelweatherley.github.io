@@ -1,160 +1,269 @@
 {
-    "title": {"text": "What's in a word?", "anchor": "start", "fontSize": 16},
-  "config": {"view": {"continuousWidth": 300, "continuousHeight": 300}},
-  "layer": [
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "title": {
+    "text": "Unlike portion-related words, trend words have little effect on prices",
+    "anchor": "start",
+    "fontSize": 16
+  },
+  "config": {
+    "view": {
+      "continuousWidth": 300,
+      "continuousHeight": 300
+    }
+  },
+  "vconcat": [
     {
-      "data": {"name": "data-d285a7403ed98ae579761d64a864032b"},
-      "mark": {"type": "rule", "color": "#999"},
-      "encoding": {"x": {"field": "x", "type": "quantitative"}}
-    },
-    {
-      "data": {"name": "data-8cc82e133cf513055918b965bfde09b4"},
-      "mark": {"type": "rule", "strokeWidth": 6},
-      "encoding": {
-        "color": {
-          "condition": {"test": "abs(datum.premium) < 0.5", "value": "#dddddd"},
-          "value": "#f0c7df"
-        },
-        "tooltip": [
-          {"field": "word", "title": "Word", "type": "nominal"},
-          {
-            "field": "premium",
-            "format": "+.0f",
-            "title": "Median premium %",
-            "type": "quantitative"
+      "width": 800,
+      "layer": [
+        {
+          "data": {
+            "name": "data-d285a7403ed98ae579761d64a864032b"
           },
-          {
-            "field": "p25",
-            "format": "+.0f",
-            "title": "25th percentile %",
-            "type": "quantitative"
+          "mark": {
+            "type": "rule",
+            "color": "#999"
           },
-          {
-            "field": "p75",
-            "format": "+.0f",
-            "title": "75th percentile %",
-            "type": "quantitative"
-          },
-          {
-            "field": "dearer",
-            "format": ".0f",
-            "title": "% of pairs dearer",
-            "type": "quantitative"
-          },
-          {
-            "field": "pairs",
-            "format": ",",
-            "title": "Venue–dish pairs",
-            "type": "quantitative"
-          },
-          {
-            "field": "venues",
-            "format": ",",
-            "title": "Venues",
-            "type": "quantitative"
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative"
+            }
           }
-        ],
-        "x": {"field": "p25", "type": "quantitative"},
-        "x2": {"field": "p75"},
-        "y": {
-          "field": "word",
-          "sort": {"field": "premium", "order": "descending"},
-          "title": null,
-          "type": "nominal"
-        }
-      }
-    },
-    {
-      "data": {"name": "data-8cc82e133cf513055918b965bfde09b4"},
-      "mark": {"type": "circle", "opacity": 1, "size": 100},
-      "encoding": {
-        "color": {
-          "condition": {"test": "abs(datum.premium) < 0.5", "value": "#9a9a9a"},
-          "value": "#a42d72"
         },
-        "tooltip": [
-          {"field": "word", "title": "Word", "type": "nominal"},
-          {
-            "field": "premium",
-            "format": "+.0f",
-            "title": "Median premium %",
-            "type": "quantitative"
+        {
+          "data": {
+            "name": "data-8cc82e133cf513055918b965bfde09b4"
           },
-          {
-            "field": "p25",
-            "format": "+.0f",
-            "title": "25th percentile %",
-            "type": "quantitative"
+          "mark": {
+            "type": "rule",
+            "strokeWidth": 6
           },
-          {
-            "field": "p75",
-            "format": "+.0f",
-            "title": "75th percentile %",
-            "type": "quantitative"
-          },
-          {
-            "field": "dearer",
-            "format": ".0f",
-            "title": "% of pairs dearer",
-            "type": "quantitative"
-          },
-          {
-            "field": "pairs",
-            "format": ",",
-            "title": "Venue–dish pairs",
-            "type": "quantitative"
-          },
-          {
-            "field": "venues",
-            "format": ",",
-            "title": "Venues",
-            "type": "quantitative"
+          "encoding": {
+            "color": {
+              "condition": {
+                "test": "abs(datum.premium) < 0.5",
+                "value": "#dddddd"
+              },
+              "value": "#f0c7df"
+            },
+            "tooltip": [
+              {
+                "field": "word",
+                "title": "Word",
+                "type": "nominal"
+              },
+              {
+                "field": "premium",
+                "format": "+.0f",
+                "title": "Median premium %",
+                "type": "quantitative"
+              },
+              {
+                "field": "p25",
+                "format": "+.0f",
+                "title": "25th percentile %",
+                "type": "quantitative"
+              },
+              {
+                "field": "p75",
+                "format": "+.0f",
+                "title": "75th percentile %",
+                "type": "quantitative"
+              },
+              {
+                "field": "dearer",
+                "format": ".0f",
+                "title": "% of pairs dearer",
+                "type": "quantitative"
+              },
+              {
+                "field": "pairs",
+                "format": ",",
+                "title": "Venue–dish pairs",
+                "type": "quantitative"
+              },
+              {
+                "field": "venues",
+                "format": ",",
+                "title": "Venues",
+                "type": "quantitative"
+              }
+            ],
+            "x": {
+              "field": "p25",
+              "type": "quantitative"
+            },
+            "x2": {
+              "field": "p75"
+            },
+            "y": {
+              "field": "word",
+              "sort": {
+                "field": "premium",
+                "order": "descending"
+              },
+              "title": null,
+              "type": "nominal"
+            }
           }
-        ],
-        "x": {
-          "field": "premium",
-          "title": "Price vs same dish without modifying word, same venue (%)",
-          "type": "quantitative"
         },
-        "y": {
-          "field": "word",
-          "sort": {"field": "premium", "order": "descending"},
-          "title": null,
-          "type": "nominal"
+        {
+          "data": {
+            "name": "data-8cc82e133cf513055918b965bfde09b4"
+          },
+          "mark": {
+            "type": "circle",
+            "opacity": 1,
+            "size": 100
+          },
+          "encoding": {
+            "color": {
+              "condition": {
+                "test": "abs(datum.premium) < 0.5",
+                "value": "#9a9a9a"
+              },
+              "value": "#a42d72"
+            },
+            "tooltip": [
+              {
+                "field": "word",
+                "title": "Word",
+                "type": "nominal"
+              },
+              {
+                "field": "premium",
+                "format": "+.0f",
+                "title": "Median premium %",
+                "type": "quantitative"
+              },
+              {
+                "field": "p25",
+                "format": "+.0f",
+                "title": "25th percentile %",
+                "type": "quantitative"
+              },
+              {
+                "field": "p75",
+                "format": "+.0f",
+                "title": "75th percentile %",
+                "type": "quantitative"
+              },
+              {
+                "field": "dearer",
+                "format": ".0f",
+                "title": "% of pairs dearer",
+                "type": "quantitative"
+              },
+              {
+                "field": "pairs",
+                "format": ",",
+                "title": "Venue–dish pairs",
+                "type": "quantitative"
+              },
+              {
+                "field": "venues",
+                "format": ",",
+                "title": "Venues",
+                "type": "quantitative"
+              }
+            ],
+            "x": {
+              "field": "premium",
+              "title": "Price vs same dish without modifying word, same venue (%)",
+              "type": "quantitative"
+            },
+            "y": {
+              "field": "word",
+              "sort": {
+                "field": "premium",
+                "order": "descending"
+              },
+              "title": null,
+              "type": "nominal"
+            }
+          }
+        },
+        {
+          "data": {
+            "name": "data-8cc82e133cf513055918b965bfde09b4"
+          },
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "color": "#444",
+            "dx": 10,
+            "fontSize": 12
+          },
+          "encoding": {
+            "text": {
+              "field": "lab",
+              "type": "nominal"
+            },
+            "x": {
+              "field": "p75",
+              "type": "quantitative"
+            },
+            "y": {
+              "field": "word",
+              "sort": {
+                "field": "premium",
+                "order": "descending"
+              },
+              "title": null,
+              "type": "nominal"
+            }
+          },
+          "transform": [
+            {
+              "calculate": "abs(datum.premium) < 0.5 ? 'no premium' : (datum.premium > 0 ? '+' : '') + format(datum.premium, '.0f') + '%'",
+              "as": "lab"
+            }
+          ]
         }
-      }
+      ]
     },
     {
-      "data": {"name": "data-8cc82e133cf513055918b965bfde09b4"},
+      "width": 800,
+      "height": 30,
+      "data": {
+        "values": [
+          {}
+        ]
+      },
       "mark": {
         "type": "text",
         "align": "left",
-        "color": "#444",
-        "dx": 10,
-        "fontSize": 12
+        "baseline": "top",
+        "fontSize": 11,
+        "color": "#777",
+        "lineHeight": 15
       },
       "encoding": {
-        "text": {"field": "lab", "type": "nominal"},
-        "x": {"field": "p75", "type": "quantitative"},
+        "x": {
+          "value": 0
+        },
         "y": {
-          "field": "word",
-          "sort": {"field": "premium", "order": "descending"},
-          "title": null,
-          "type": "nominal"
+          "value": 0
+        },
+        "text": {
+          "value": [
+            "Each venue’s dishes with the word are compared with the same type of dish without it at that venue (e.g. a vegan burger vs its other burgers).",
+            "About 35,000 venue/dish comparisons from a random 5% of UK venues plus London’s cafes, pubs and bakeries. Source: LSE Growth Lab, AutoCPI (menu photos)."
+          ]
         }
       },
-      "transform": [
-        {
-          "calculate": "abs(datum.premium) < 0.5 ? 'no premium' : (datum.premium > 0 ? '+' : '') + format(datum.premium, '.0f') + '%'",
-          "as": "lab"
-        }
-      ]
+      "view": {
+        "stroke": null
+      }
     }
   ],
-  "width": 800,
-  "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json",
+  "spacing": 10,
   "datasets": {
-    "data-d285a7403ed98ae579761d64a864032b": [{"x": 0}],
+    "data-d285a7403ed98ae579761d64a864032b": [
+      {
+        "x": 0
+      }
+    ],
     "data-8cc82e133cf513055918b965bfde09b4": [
       {
         "word": "loaded",
@@ -276,7 +385,7 @@
         "dearer": 46.1,
         "naive": 5.7
       },
-       {
+      {
         "word": "chai",
         "pairs": 277,
         "venues": 238,
