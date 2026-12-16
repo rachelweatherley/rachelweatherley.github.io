@@ -6,7 +6,7 @@
     "anchor": "start",
     "fontSize": 16,
     "subtitleFontSize": 12,
-    "subtitleColor": "#555"
+    "subtitleColor": "#333"
   },
   "vconcat": [
     {
@@ -103,12 +103,12 @@
         "header": {
           "labelFontSize": 13,
           "labelFontWeight": "bold",
-          "labelColor": "#333"
+          "labelColor": "#000"
         }
       },
       "columns": 4,
       "spec": {
-        "width": 150,
+        "width": 160,
         "height": 110,
         "mark": {
           "type": "line",
@@ -166,8 +166,8 @@
     "font": "Helvetica Neue, Arial, sans-serif",
     "view": {"stroke": null},
     "axis": {
-      "labelColor": "#666",
-      "titleColor": "#666",
+      "labelColor": "#000",
+      "titleColor": "#000",
       "gridColor": "#eee",
       "titleFontWeight": "normal"
     }
